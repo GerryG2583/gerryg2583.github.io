@@ -38,6 +38,7 @@ More recently, I've been exploring how AI can support documentation teams by red
 
 - MadCap Flare
 - Oxygen XML Editor
+- Docusaurus
 - DITA, XML, Markdown, HTML
 - GitHub and Git-based workflows
 - Confluence and Jira
