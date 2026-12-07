@@ -18,7 +18,7 @@ Alongside technical writing, I work on documentation strategy, information archi
 ## Key Projects
 
 ### AI Document Processing Engine
-Co-created an AI-powered workflow to modernize documentation. The engine converts Word documents to Markdown, applies AI-assisted improvements, and recreates release-ready Word and Markdown output for a wider range of content and delivery needs.
+Co-created an AI-powered workflow to modernize documentation. The engine converts Word documents to Markdown, applies AI-assisted improvements, and recreates release-ready Word and Markdown output for a wider range of content and delivery needs. This is now being utilized to produce documentation in Docusaurus and publish the output to GitHub Pages. 
 
 **Impact:** Faster document modernisation, more consistent style, improved content quality, and reusable Markdown source content.
 
