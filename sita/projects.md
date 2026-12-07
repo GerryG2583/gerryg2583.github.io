@@ -13,7 +13,7 @@ The AI Document Processing Engine modernises Word-based documentation workflows 
 
 ![AI Document Processing Engine](../images/ai-doc-processing-engine.jpg)
 
-This project is currently in the process of being integrated into the wider SITA Agentic toolkit.
+This project is currently in the process of being integrated into the wider SITA Agentic toolkit. I am also utilizing this tool to modernize the documentation using the generated Markdown files with Docusaurus and publishing to GitHub Pages. 
 
 ---
 
